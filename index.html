@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">5
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我们想要的世界</title>
+</head>
+
+<body>
+    <div class="todo-app">
+        <div class="title">ljy他父亲 の app</div>
+        <div class="todo-form">
+            <input class="todo-input" type="text" placeholder="输入关键词">
+            <div class="todo-button">搜索关键词</div>
+        </div>
+    <div class="item completed">
+        <div>
+            <input type="checkbox"/>
+            <span class="name">吃饭</span>
+            
+        </div>
+    <div class="del">del</div>
+    </div>
+     <div class="item">
+        <div>
+            <input type="checkbox"/>
+            <span class="name">吃饭</span>
+            
+        </div>
+    <div class="del">del</div>
+    </div>
+     <div class="item">
+        <div>
+            <input type="checkbox"/>
+            <span class="name">吃饭</span>
+            
+        </div>
+    <div class="del">del</div>
+    </div>
+    </div>
+    <style>
+        .completed{
+            text-decoration: line-through;
+            opacity: 0.4;
+        }
+        .del{
+            color: red;
+        }
+        .item{
+            display: flex;
+
+            align-items: center;
+            justify-content: space-between;
+
+            box-sizing: border-box;
+            width: 80%;
+            height: 50px;
+            margin: 8px auto;
+            padding: 16px;
+            border-radius: 20px;
+            box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 20px;
+        }
+        .todo-button{
+            width: 100px;
+            height: 52px;
+            border-radius: 0 20px 20px 0;/*圆角*/
+            line-height: 52px ;         /*上下居中*/
+            text-align: center;         /*字体居中*/
+            background: linear-gradient(
+                to right,
+                rgb(113,65,168),
+                rgb(44,114,251,1)
+            );/*渐变*/
+            cursor: pointer;            /*鼠标标示*/
+            user-select: none;
+            color: #ffff;
+        }
+        .todo-input{
+            padding-left: 15px;
+            border: 1px solid rgb(207, 205, 205) ;
+            outline: none;      /*选中不显示框*/
+            width: 60%;
+            height: 50px;
+            border-radius: 20px 0 0 20px;
+
+        }
+        .todo-form{
+            display: flex;
+            margin-top: 20px;
+            margin-left: 30px;
+        }
+    body{
+        background: linear-gradient(to right , purple ,blue) ;
+    }
+    .todo-app{
+        width: 98%;
+        height: 500px;
+        padding-top: 30px;
+        box-sizing: border-box;
+        background-color: #ffff;
+        border-radius: 5px;
+        margin-top: 40px;
+        margin-left: 1%;
+    }
+    .title{
+        font-size: 30px;
+        font-weight: 700;
+        text-align: center;
+    }
+    </style>
+</body>
+</html>
